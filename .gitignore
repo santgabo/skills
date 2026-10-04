@@ -1,0 +1,14 @@
+# Archivos locales del sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dependencias y secretos locales
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Resultados locales de evaluación
+*-workspace/

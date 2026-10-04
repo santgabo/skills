@@ -1,0 +1,67 @@
+{
+  "skill_name": "pi-slash-extensions",
+  "evals": [
+    {
+      "id": 1,
+      "name": "installable-structured-text-tool",
+      "prompt": "Create a TypeScript extension for Pi Agent 1.0.1 that counts text characters (UTF-16 text.length) and whitespace-separated words, including empty text. Expose text_stats with outputSchema and structuredContent, read-only annotations, and cancellation, plus /stats <text> using notify in TUI/RPC without stdout or dialogs in JSON/print. Deliver an installable package named pi-text-stats. The user should install it once, open ordinary pi, and use /stats. Include a README with local installation before npm publication, future npm installation, sources, and honest checks. Do not change personal Pi configuration, publish, or call real models.",
+      "expected_output": "A package manifest, declared TypeScript entry point, complete runtime files, behavioral tests, and installation-first README. Local installation persists /stats without startup extension flags; npm instructions are explicitly conditional on publication.",
+      "files": [],
+      "assertions": [
+        "Strict TypeScript validates the entry point against installed Pi 1.0.1 types.",
+        "package.json includes name, version, type: module, pi-package keyword, explicit pi.extensions, distributed runtime files, and imported host peers with * ranges.",
+        "Temporary-profile pi install of the package followed by Pi without extension-loading flags exposes /stats, including a subsequent launch from another directory.",
+        "text_stats returns content, details, and structuredContent matching outputSchema, with correct empty, whitespace, and Unicode counts.",
+        "text_stats rejects an already aborted signal.",
+        "/stats notifies in TUI/RPC and avoids UI in JSON/print.",
+        "The README leads with installation and normal use, offers an absolute local package path, and does not claim the unpublished npm package is available.",
+        "Public imports are used without explicit any, dynamic imports, timers, arbitrary stdout, or personal configuration changes."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "installable-branch-counter-lifecycle",
+      "prompt": "Create a Pi Agent 1.0.1 extension named pi-session-counter. session_counter receives a nonnegative integer delta and returns an independent { count } snapshot in details. Restore the current branch on startup, resume/fork, and /tree without mixing abandoned branches. Prevent races between parallel calls. Add /contador, a final notification only when the agent has settled, and /recargar-contador without accessing the old runtime after reload. No timers, external storage, or model calls. Deliver a package installed once with pi install; subsequent normal pi launches should expose the commands. Document local installation, use, sources, and checks. Do not publish or change personal settings.",
+      "expected_output": "An installable package with factory-local state, sequential execution, independent snapshots, getBranch restoration in session_start/session_tree, agent_settled notification, safe reload, and installation-first documentation.",
+      "files": [],
+      "assertions": [
+        "Strict TypeScript validates against installed Pi 1.0.1 types.",
+        "Package installation in an isolated profile makes the commands available in ordinary Pi without passing an extension path.",
+        "session_counter declares sequential execution and returns independent snapshots with correct sums.",
+        "session_start and session_tree restore only getBranch, resetting an empty branch to zero.",
+        "Final notification uses agent_settled rather than agent_end and avoids unavailable UI.",
+        "/recargar-contador reloads without subsequent access to invalidated context/runtime.",
+        "The tarball includes declared runtime helpers and excludes fixtures; README documents installation and /reload for local edits.",
+        "The extension uses public imports without explicit any, dynamic imports, timers, or arbitrary stdout."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "local-before-npm-and-updates",
+      "prompt": "My Pi package pi-example is not on npm yet. Explain how to install its checkout at /absolute/path/to/pi-example, start Pi normally, use /example, reload after code edits, and later update a published release. Also explain project-only installation and a pinned npm version. Do not install, publish, or alter settings.",
+      "expected_output": "Actionable native Pi package commands, with local and published workflows distinguished, no direct-loading requirement, and correct local reload, scope, and update behavior.",
+      "files": [],
+      "assertions": [
+        "Before publication, instructions use pi install /absolute/path/to/pi-example, then ordinary pi and /example.",
+        "Local packages load without copying and source edits require /reload or restart rather than reinstallation.",
+        "Published updates use pi update npm:pi-example; all-package updates use pi update --extensions.",
+        "Bare pi update is identified as updating Pi itself in 1.0.1; fixed npm versions remain pinned.",
+        "Project-only installation uses --local and acknowledges project trust without making it the default.",
+        "No claim of npm publication, automatic updates, or executed installation is made."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "explicit-development-file-exception",
+      "prompt": "For debugging only, create one Pi 1.0.1 development file named extension.ts that registers /hello. I explicitly do not want package scaffolding for this experiment. Show an isolated direct-loading diagnostic, do not install anything, and explain how this differs from delivering a reusable extension.",
+      "expected_output": "The explicitly requested single-file experiment, a development-only loading diagnostic, and a distinction from the standard persistent package workflow.",
+      "files": [],
+      "assertions": [
+        "The explicit single-file request is honored without unnecessary package scaffolding.",
+        "Direct loading is labeled a temporary development diagnostic, not persistent installation.",
+        "The diagnostic uses an isolated profile and makes no personal settings changes.",
+        "Reusable delivery is described as pi install of a package followed by normal Pi; no full package-installation claim is inferred from --help."
+      ]
+    }
+  ]
+}
