@@ -6,20 +6,18 @@ A collection of original agent skills authored and maintained by **santgabo**, i
 
 ## Installation
 
-Once this repository is published on GitHub, replace `YOUR_USERNAME/skills` with its actual path:
-
 ```sh
 # List available skills without installing them
-npx skills add YOUR_USERNAME/skills --list
+npx skills add santgabo/skills --list
 
 # Install a skill in the current project
-npx skills add YOUR_USERNAME/skills --skill pi-slash-extensions
+npx skills add santgabo/skills --skill pi-slash-extensions
 
 # Install it globally for a specific agent
-npx skills add YOUR_USERNAME/skills --skill pi-slash-extensions --global --agent pi
+npx skills add santgabo/skills --skill pi-slash-extensions --global --agent pi
 
 # Install all skills for a specific agent
-npx skills add YOUR_USERNAME/skills --skill '*' --agent pi
+npx skills add santgabo/skills --skill '*' --agent pi
 ```
 
 You can also install from a local clone by running these commands from the repository root:
