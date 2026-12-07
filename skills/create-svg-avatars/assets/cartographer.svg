@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="carta-titulo">
-  <title id="carta-titulo">La cartógrafa, con gorra verde y un mapa desplegado</title>
-  <g id="carta-nuca" fill="#563323">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="cartographer-titulo">
+  <title id="cartographer-titulo">The cartographer, with a green cap and an unfolded map</title>
+  <g id="cartographer-nuca" fill="#563323">
     <path d="M52 100C42 133 53 145 43 159C29 174 38 192 56 192C54 205 70 214 85 208C100 224 130 208 128 186L145 97Z"/>
   </g>
-  <g id="carta-cuello">
+  <g id="cartographer-cuello">
     <path fill="#185E59" d="M73 215Q86 186 124 182Q154 178 176 201L184 217Q155 233 115 228Q86 226 73 215Z"/>
     <path fill="#F4BD57" d="M107 195L132 189L155 194Q147 209 128 218Q113 213 107 195Z"/>
   </g>
-  <g id="carta-cara">
+  <g id="cartographer-cara">
     <path fill="#D99A69" d="M64 113C65 82 94 68 128 68C168 68 192 86 193 123L193 155C192 183 173 196 143 200C107 205 72 193 66 166Q60 151 64 113Z"/>
     <path fill="#563323" d="M56 112L66 80L155 73Q144 94 121 103Q95 108 86 127C81 139 74 145 63 145Z"/>
   </g>
-  <g id="carta-ojos" fill="#2A201D">
+  <g id="cartographer-ojos" fill="#2A201D">
     <rect x="119" y="128" width="15" height="31" rx="7.5"/>
     <rect x="162" y="126" width="13" height="28" rx="6.5"/>
   </g>
-  <g id="carta-gorra">
+  <g id="cartographer-gorra">
     <path fill="#2E8175" d="M49 118C42 103 43 82 50 67C59 47 81 35 109 31C147 24 165 33 175 48Q185 62 188 80Q128 76 86 103L60 123Z"/>
     <path fill="#195B55" d="M47 102Q75 78 120 70Q157 64 186 71L190 84Q137 81 97 102L62 123Q51 128 47 117Z"/>
     <path fill="#123E3C" d="M65 112C86 94 118 81 160 74C187 70 213 70 221 76C229 84 212 93 182 94Q127 95 96 108Q76 118 65 112Z"/>
   </g>
-  <g id="carta-mapa">
+  <g id="cartographer-mapa">
     <path fill="#F5C267" d="M164 187L180 179L198 184L216 174L220 205L202 218L184 212L169 222Z"/>
     <path fill="#CB883E" d="M180 179L198 184L202 218L184 212Z"/>
   </g>
