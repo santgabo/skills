@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="brisa-titulo">
+  <title id="brisa-titulo">Brisa, un bot coral que levanta la mirada</title>
+  <g id="brisa-cuerpo" fill="#EB563C">
+    <path d="M39 125C52 102 92 62 137 37C151 29 161 33 173 47C195 73 212 110 220 145C229 185 215 205 184 214C153 223 110 223 72 210C36 198 17 170 39 125Z"/>
+  </g>
+  <g id="brisa-ojos" fill="#FFF9EB" transform="rotate(-18 155 102)">
+    <rect x="124" y="83" width="22" height="48" rx="11"/>
+    <rect x="168" y="78" width="16" height="41" rx="8"/>
+  </g>
+</svg>

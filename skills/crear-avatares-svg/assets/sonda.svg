@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="sonda-titulo">
+  <title id="sonda-titulo">Sonda, un cristal azul que se asoma hacia la izquierda</title>
+  <g id="sonda-cuerpo">
+    <path fill="#3545BF" d="M42 73Q42 63 54 57L126 27Q137 23 150 29L205 54Q215 59 216 71L224 150Q225 160 217 169L168 219Q161 226 150 224L58 203Q46 200 44 186L37 123Z"/>
+    <path fill="#6176F3" d="M42 73Q42 63 54 57L126 27Q137 23 150 29L205 54Q208 55 210 57L165 83Q155 89 154 101L150 193Q149 208 155 225Q152 225 150 224L58 203Q46 200 44 186L37 123Z"/>
+  </g>
+  <g id="sonda-ojos" fill="#FFFBEF" transform="rotate(5 90 126)">
+    <rect x="50" y="105" width="15" height="35" rx="7.5"/>
+    <rect x="88" y="105" width="22" height="44" rx="11"/>
+  </g>
+</svg>

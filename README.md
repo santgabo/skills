@@ -33,6 +33,7 @@ There is no need to publish an npm package: `npx` runs the `skills` installer, w
 
 | Skill | Description |
 | --- | --- |
+| [crear-avatares-svg](skills/crear-avatares-svg/SKILL.md) | Create editable SVG avatars and bot families with expressive geometric shapes, simple eyes, and depth suggested by perspective or overlap. Use for minimalist Grokbot-style mascots, character portraits with capsule eyes, and variations of an avatar in this style. |
 | [pi-slash-extensions](skills/pi-slash-extensions/SKILL.md) | Create, modify, review, and debug TypeScript extensions for Pi Agent v1 that users invoke inside Pi Agent through slash commands such as `/example`. Verified reference: Pi 1.0.1. |
 
 Installation compatibility does not mean every skill works with every agent: check the requirements in the corresponding `SKILL.md`.
@@ -45,6 +46,12 @@ Installation compatibility does not mean every skill works with every agent: che
 ├── README.es.md
 ├── .gitignore
 └── skills/
+    ├── crear-avatares-svg/
+    │   ├── SKILL.md
+    │   └── assets/
+    │       ├── brisa.svg
+    │       ├── cartografa.svg
+    │       └── sonda.svg
     └── pi-slash-extensions/
         ├── SKILL.md
         ├── references/
