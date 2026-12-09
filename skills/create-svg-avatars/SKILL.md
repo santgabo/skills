@@ -11,7 +11,13 @@ Draw each avatar as a native vector. Start from the theme, character, and gestur
 
 - **Geometric bot.** Build a single recognizable mass, for example a rounded wedge, a flattened disc, a smooth pebble, or a cloud with a few lobes. Use one lead color and two light eyes over a deep tone. See [Breeze](assets/breeze.svg) for an example of volume with a single body fill.
 - **Faceted bot.** Add a single side plane from the same color family when showing thickness or a fold matters. Make the plane begin and end at direction changes in the outline. See [Probe](assets/probe.svg) for how the two planes fit together.
-- **Portrait.** Build a compact head, soft cheeks, and two dark eyes over lighter skin. Draw back to front: back hair or neck, face, eyes, and a lock of hair or the hat brim. Pick the detail that identifies the subject, for example a hairstyle, headwear, garment, or object. Make it recognizable by its outer shape; if there is an object, it may cover a bottom corner of the bust. For portraits of people or adaptations of artworks, choose one or two of the numbered examples in [`assets/`](assets/) with a similar pose or identifying feature. Start with [Girl with a Pearl Earring](assets/01-vermeer-girl.svg) for a turned pose and a single accent, [Frida](assets/09-frida.svg) for a distinctive hair silhouette, or [Amelia Earhart](assets/29-amelia-earhart.svg) for headwear and accessories.
+- **Portrait.** Take the pose and one or two identifying shapes from the subject; take the face proportions from the numbered portraits in [`assets/`](assets/). Choose the closest reference: [Amelia Earhart](assets/29-amelia-earhart.svg) for a rounded face and headwear, [Frida](assets/09-frida.svg) for a distinctive hair silhouette, or [Girl with a Pearl Earring](assets/01-vermeer-girl.svg) for a turned pose and a single accent.
+
+### Portraits from a likeness
+
+1. **Shape the face first.** Draw the bare face as a squat, rounded pebble. For a frontal pose, try a cheek-to-cheek width about 1.2 times the face height, measured without ears or hair. Carry the fullness down into the lower cheeks and join them with a broad, shallow curve for the chin. Keep that short lower face when turning the head.
+2. **Place the likeness on that shape.** Draw the sweep from a hair part, the edge of a beard, or the frame of a pair of glasses as a simple silhouette. Fit each piece to the new temples and cheeks. Keep the two dark capsule eyes upright and put a small bust behind the head so the collar just peeks out.
+3. **Check at 32–48 px.** With hair and accessories hidden, does the face still read as a soft, wide oval? If it tapers to a point, widen the lower cheeks and raise the chin in the face path itself; leave the eyes and clothing unstretched. Restore the layers and check that the identifying shapes still read at the same size.
 
 ## Add volume and character
 
