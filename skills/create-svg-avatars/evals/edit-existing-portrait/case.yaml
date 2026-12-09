@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: edit-existing-portrait
+expected_outcome: |
+  An editable copy of Girl with a Pearl Earring with one eye closed in a recognizable wink. The supplied SVG and all artwork outside the edited eye remain unchanged.
+context:
+  scaffold_script: place-files.sh

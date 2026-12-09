@@ -48,10 +48,13 @@ Installation compatibility does not mean every skill works with every agent: che
 └── skills/
     ├── create-svg-avatars/
     │   ├── SKILL.md
-    │   └── assets/
-    │       ├── breeze.svg
-    │       ├── cartographer.svg
-    │       └── probe.svg
+    │   ├── assets/              # Bot and portrait reference SVGs
+    │   └── evals/
+    │       ├── distinct-silhouettes/
+    │       ├── explicit-style-override/
+    │       ├── consistent-expression-variants/
+    │       ├── extend-portrait-collection/
+    │       └── edit-existing-portrait/
     └── pi-slash-extensions/
         ├── SKILL.md
         ├── references/

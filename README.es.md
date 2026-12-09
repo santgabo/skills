@@ -48,10 +48,13 @@ La compatibilidad de instalación no implica que todas las skills sirvan para to
 └── skills/
     ├── create-svg-avatars/
     │   ├── SKILL.md
-    │   └── assets/
-    │       ├── breeze.svg
-    │       ├── cartographer.svg
-    │       └── probe.svg
+    │   ├── assets/              # SVG de referencia: bots y retratos
+    │   └── evals/
+    │       ├── distinct-silhouettes/
+    │       ├── explicit-style-override/
+    │       ├── consistent-expression-variants/
+    │       ├── extend-portrait-collection/
+    │       └── edit-existing-portrait/
     └── pi-slash-extensions/
         ├── SKILL.md
         ├── references/

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: distinct-silhouettes
+expected_outcome: |
+  Three separate editable SVGs with transparent backgrounds and a shared indigo and cream palette. The dish, comet, and rover are identifiable from their silhouettes at 32 px.

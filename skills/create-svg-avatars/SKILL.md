@@ -11,7 +11,7 @@ Draw each avatar as a native vector. Start from the theme, character, and gestur
 
 - **Geometric bot.** Build a single recognizable mass, for example a rounded wedge, a flattened disc, a smooth pebble, or a cloud with a few lobes. Use one lead color and two light eyes over a deep tone. See [Breeze](assets/breeze.svg) for an example of volume with a single body fill.
 - **Faceted bot.** Add a single side plane from the same color family when showing thickness or a fold matters. Make the plane begin and end at direction changes in the outline. See [Probe](assets/probe.svg) for how the two planes fit together.
-- **Portrait.** Build a compact head, soft cheeks, and two dark eyes over lighter skin. Draw back to front: back hair or neck, face, eyes, and a lock of hair or the hat brim. Pick the detail that identifies the subject, for example a hairstyle, headwear, garment, or object. Make it recognizable by its outer shape; if there is an object, it may cover a bottom corner of the bust. See the layers in [Cartographer](assets/cartographer.svg).
+- **Portrait.** Build a compact head, soft cheeks, and two dark eyes over lighter skin. Draw back to front: back hair or neck, face, eyes, and a lock of hair or the hat brim. Pick the detail that identifies the subject, for example a hairstyle, headwear, garment, or object. Make it recognizable by its outer shape; if there is an object, it may cover a bottom corner of the bust. For portraits of people or adaptations of artworks, choose one or two of the numbered examples in [`assets/`](assets/) with a similar pose or identifying feature. Start with [Girl with a Pearl Earring](assets/01-vermeer-girl.svg) for a turned pose and a single accent, [Frida](assets/09-frida.svg) for a distinctive hair silhouette, or [Amelia Earhart](assets/29-amelia-earhart.svg) for headwear and accessories.
 
 ## Add volume and character
 
@@ -24,6 +24,6 @@ Draw each avatar as a native vector. Start from the theme, character, and gestur
 ## Build and deliver
 
 - Write self-contained SVG with a `viewBox`, a transparent background by default, and a descriptive `<title>`. Group parts that will be edited together under `<g>`. Prefer a few `path`, `rect`, `ellipse`, or `circle` elements with explicit fills. Prefix identifiers per character.
-- Open the closest example if you need to check proportions. Redraw the curves and composition for the commission. The examples are starting points; the skill also supports other shapes and characters.
+- For a new subject, borrow proportions or layering from the closest example and draw new shapes. For a requested variant of an existing SVG, start from a copy and edit the relevant elements in place so the rest of the drawing stays aligned.
 - If a viewer is available, render each SVG at working size and at 32–48 px. If only text can be produced, review the coordinates and deliver the full SVG code in a code block. Check that both eyes, the gaze direction, and the main trait are distinguishable, that the margins are clear, and that the background is the one requested. Thicken, move, or remove details that get lost. Verify the XML is valid and the drawing has no raster images or external dependencies.
 - Deliver one editable `.svg` file per character. Add a shared composition if the person asks for it. If they request code, include the full SVG.

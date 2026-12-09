@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: extend-portrait-collection
+expected_outcome: |
+  A new, editable Marie Curie avatar that fits the Frida and Amelia Earhart reference portraits. At 40 px the bun, high collar, and flask read clearly.
+context:
+  scaffold_script: place-files.sh
